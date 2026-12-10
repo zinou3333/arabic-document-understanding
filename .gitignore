@@ -1,0 +1,36 @@
+
+# Dataset and extracted images
+data/
+extracted/
+*.rar
+*.zip
+
+# Extracted features
+features/
+*.npy
+*.npz
+
+# Model checkpoints
+models/
+*.joblib
+*.pkl
+*.pth
+*.pt
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment secrets
+.env
+*.key
+
+# Temporary files
+*.log
+.DS_Store
