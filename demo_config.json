@@ -1,0 +1,4 @@
+{
+  "classifier_encoder": "dino_vits16",
+  "classifier_model_file": "probe_dino_vits16.joblib"
+}
