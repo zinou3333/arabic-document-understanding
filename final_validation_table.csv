@@ -1,0 +1,12 @@
+Famille,Modèle,Val Accuracy,Val Macro-F1
+1. Représentations apprises,clipb16_224 | SVM-RBF (amélioré),0.9329794293297943,0.9332745579553784
+1. Représentations apprises,dino_vits16 + LogReg (linear probing),0.8447246184472462,0.8454151566354188
+1. Représentations apprises,resnet50 + LogReg (linear probing),0.7856668878566688,0.7869111271715847
+2. Ensembles,Stacking (LogReg+RF+XGB),0.8540145985401459,0.854996090267789
+2. Ensembles,Soft voting (moyenne),0.8467153284671532,0.8475825056605707
+2. Ensembles,XGBoost,0.8175182481751825,0.8185838755834789
+2. Ensembles,HistGradientBoosting,0.807564698075647,0.8088054949403624
+2. Ensembles,Random Forest (500 arbres),0.7856668878566688,0.784749377553026
+2. Ensembles,Bagging (arbres),0.7120106171201062,0.7117416299620799
+2. Ensembles,AdaBoost (depth 3),0.6609157266091573,0.6638417244524524
+3. CBIR / k-NN,k-NN (k=5) sur embeddings CBIR,0.8002654280026543,0.7990708946024774

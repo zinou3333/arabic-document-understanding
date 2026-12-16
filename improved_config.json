@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "best_configuration": "clipb16_224 | SVM-RBF",
+  "encoders": [
+    "clipb16_224"
+  ],
+  "head": "SVM-RBF",
+  "C": 3,
+  "val_accuracy": 0.9329794293297943,
+  "val_macro_f1": 0.9332745579553784,
+  "reference": {
+    "name": "dino_vits16 | LogReg",
+    "val_macro_f1": 0.8454151566354188
+  },
+  "cache_size": 448,
+  "extraction": {
+    "dinos_448": {
+      "model": "vit_small_patch16_224.dino",
+      "mode": "global",
+      "size": 448
+    },
+    "dinos_tiles": {
+      "model": "vit_small_patch16_224.dino",
+      "mode": "tiles",
+      "size": 224
+    },
+    "dinov2b_224": {
+      "model": "vit_base_patch14_dinov2.lvd142m",
+      "mode": "global",
+      "size": 224
+    },
+    "clipb16_224": {
+      "model": "vit_base_patch16_clip_224.openai",
+      "mode": "global",
+      "size": 224
+    },
+    "dinob_224": {
+      "model": "vit_base_patch16_224.dino",
+      "mode": "global",
+      "size": 224
+    }
+  }
+}
