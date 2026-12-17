@@ -21,7 +21,7 @@ Arabic Documents OCR Dataset – Humans in the Loop.
 
 1. Dataset audit and preprocessing
 2. HOG and classical machine learning
-3. Deep learning
+3. embeddings and linear probing.ipynb
 4. Self-supervised learning
 5. Ensemble learning
 6. Document layout detection
