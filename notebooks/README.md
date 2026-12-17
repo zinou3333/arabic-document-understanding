@@ -7,6 +7,6 @@ This folder contains all Jupyter notebooks used in the project.
 - 03_deep_learning.ipynb
 - 04_self_supervised_learning.ipynb
 - 05_ensemble_learning.ipynb
-- 06_document_detection.ipynb
-- 07_arabic_ocr.ipynb
-- 08_final_evaluation.ipynb
+- 06_cbir_retrieval.ipnyb
+- 07_final_evaluation.ipynb
+- 08_interface_demo.ipynb
